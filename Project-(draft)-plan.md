@@ -24,4 +24,5 @@ Here are the issues to take into account:
 - Open Steering Committee (https://github.com/infra-geo-ouverte/igo2-lib/issues/9)
 - License of the project (https://github.com/infra-geo-ouverte/igo2-lib/issues/10)
 - How to mange RFC, issues and any request
-- Possible partners
+- How to define Igo2Lib definition versus Igo2 package (https://github.com/infra-geo-ouverte/igo2)
+- Possible new partners
