@@ -16,6 +16,7 @@ Here the features needed:
 - Security using token
 - Measurement Tool
 - Simple editing tool
+- Web GIS real-time collaboration
 
 
 Here are the issues to take into account:
