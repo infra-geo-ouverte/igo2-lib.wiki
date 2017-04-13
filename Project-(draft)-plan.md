@@ -11,7 +11,7 @@ Here the features needed:
 - Printing map in PDF (ex. disconnect from the web)
 - Routing tool using OSRM
 - Simple layer management
-- Spatial analysis tool based on WFS request and API service
+- Spatial query/analysis tool based on WFS request and API service
 - Map Contexts in JSON
 - Security using token
 - Measurement Tool
