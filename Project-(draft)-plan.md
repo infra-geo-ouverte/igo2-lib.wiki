@@ -23,4 +23,5 @@ Here are the issues to take into account:
 - Designing and deciding technological architecture (https://github.com/infra-geo-ouverte/igo2-lib/issues/8)
 - Open Steering Committee (https://github.com/infra-geo-ouverte/igo2-lib/issues/9)
 - License of the project (https://github.com/infra-geo-ouverte/igo2-lib/issues/10)
-- Partners
+- How to mange RFC, issues and any request
+- Possible partners
