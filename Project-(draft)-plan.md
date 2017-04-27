@@ -6,7 +6,7 @@ This project aims at given a simple-to-use GIS web apps (mobile, desktop) using 
 
 Here the features needed:
 - Support medias such as mobile, tablet and desktop in the same source code
-- Add multiple search location service tool (ex. Nominatim, layer service)
+- Add multiple search location service tool (ex. Nominatim, API, layer service)
 - Time analysis tool (WMS-Time)
 - Printing map in PDF (ex. disconnect from the web)
 - Routing tool using OSRM
