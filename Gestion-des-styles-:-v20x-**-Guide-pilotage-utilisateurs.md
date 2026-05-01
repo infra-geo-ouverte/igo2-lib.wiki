@@ -1,7 +1,7 @@
 ## Public cible
 Ce guide s'adresse aux pilotes/super users qui configurent des contextes de carte dans `public/contexts/*.json`.
 
-## Ce qui a changé avec PR #1830
+## Ce qui a changé après la version 20.x
 Le champ `style` d'une couche vectorielle peut maintenant prendre:
 - un style OpenLayers simple = OlFlatStyle (éditable via l'UI);
 - un style Geostyler (avancé, piloté par JSON);
