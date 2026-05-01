@@ -6,5 +6,5 @@ Cette page d’accueil sert de point d’entrée vers la documentation technique
 
 
 ### Stylage
-- [Guide développeurs – Stylage des couches](https://github.com/infra-geo-ouverte/igo2-lib/wiki/PR-1830-guide-developpeurs-style-couches)
-- [Guide pilotes/super users – Stylage des couches](https://github.com/infra-geo-ouverte/igo2-lib/wiki/PR-1830-guide-utilisateurs-style-couches)
+- [Guide développeurs – Stylage des couches](https://github.com/infra-geo-ouverte/igo2-lib/wiki/Gestion-des-styles-:-v20x-**-Guide-d%C3%A9veloppeurs)
+- [Guide pilotes/super users – Stylage des couches](https://github.com/infra-geo-ouverte/igo2-lib/wiki/Gestion-des-styles-:-v20x-**-Guide-pilotage-utilisateurs)
